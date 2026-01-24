@@ -1,0 +1,28 @@
+{
+  "id": "nodes/web-front-end",
+  "title": "Web Front End",
+  "description": "Details",
+  "source": "@site/docs/nodes/web-front-end.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/web-front-end",
+  "permalink": "/nodes/web-front-end",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "web-front-end",
+    "id": "web-front-end",
+    "title": "Web Front End"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Feed",
+    "permalink": "/nodes/trade-feed"
+  },
+  "next": {
+    "title": "Ingress Controller",
+    "permalink": "/nodes/ingress"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "relationships/position-service-to-database",
+  "title": "Position Service To Database",
+  "description": "Details",
+  "source": "@site/docs/relationships/position-service-to-database.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/position-service-to-database",
+  "permalink": "/relationships/position-service-to-database",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "position-service-to-database",
+    "id": "position-service-to-database",
+    "title": "Position Service To Database"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Account Service To People Service",
+    "permalink": "/relationships/account-service-to-people-service"
+  },
+  "next": {
+    "title": "Trade Service To Database",
+    "permalink": "/relationships/trade-service-to-database"
+  }
+}

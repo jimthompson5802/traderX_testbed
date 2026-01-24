@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trade-processor-to-trade-feed",
+  "title": "Trade Processor To Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/relationships/trade-processor-to-trade-feed.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trade-processor-to-trade-feed",
+  "permalink": "/relationships/trade-processor-to-trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trade-processor-to-trade-feed",
+    "id": "trade-processor-to-trade-feed",
+    "title": "Trade Processor To Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Processor To Database",
+    "permalink": "/relationships/trade-processor-to-database"
+  },
+  "next": {
+    "title": "Web Front End To Account Service",
+    "permalink": "/relationships/web-front-end-to-account-service"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "relationships/web-front-end-to-reference-data",
+  "title": "Web Front End To Reference Data",
+  "description": "Details",
+  "source": "@site/docs/relationships/web-front-end-to-reference-data.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/web-front-end-to-reference-data",
+  "permalink": "/relationships/web-front-end-to-reference-data",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "web-front-end-to-reference-data",
+    "id": "web-front-end-to-reference-data",
+    "title": "Web Front End To Reference Data"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Front End To People Service",
+    "permalink": "/relationships/web-front-end-to-people-service"
+  },
+  "next": {
+    "title": "Web Front End To Trade Feed",
+    "permalink": "/relationships/web-front-end-to-trade-feed"
+  }
+}

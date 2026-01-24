@@ -1,0 +1,28 @@
+{
+  "id": "flows/account-management-flow",
+  "title": "Account Management Flow",
+  "description": "Details",
+  "source": "@site/docs/flows/account-management-flow.md",
+  "sourceDirName": "flows",
+  "slug": "/flows/account-management-flow",
+  "permalink": "/flows/account-management-flow",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "flow-id": "account-management-flow",
+    "id": "account-management-flow",
+    "title": "Account Management Flow"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Execution Flow",
+    "permalink": "/flows/trade-execution-flow"
+  },
+  "next": {
+    "title": "Position Viewing Flow",
+    "permalink": "/flows/position-viewing-flow"
+  }
+}

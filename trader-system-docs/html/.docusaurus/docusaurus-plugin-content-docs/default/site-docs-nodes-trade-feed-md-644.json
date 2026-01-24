@@ -1,0 +1,28 @@
+{
+  "id": "nodes/trade-feed",
+  "title": "Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/nodes/trade-feed.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/trade-feed",
+  "permalink": "/nodes/trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "trade-feed",
+    "id": "trade-feed",
+    "title": "Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Reference Data Service",
+    "permalink": "/nodes/reference-data"
+  },
+  "next": {
+    "title": "Web Front End",
+    "permalink": "/nodes/web-front-end"
+  }
+}

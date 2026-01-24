@@ -1,0 +1,28 @@
+{
+  "id": "relationships/ingress-to-reference-data",
+  "title": "Ingress To Reference Data",
+  "description": "Details",
+  "source": "@site/docs/relationships/ingress-to-reference-data.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/ingress-to-reference-data",
+  "permalink": "/relationships/ingress-to-reference-data",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "ingress-to-reference-data",
+    "id": "ingress-to-reference-data",
+    "title": "Ingress To Reference Data"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress To People Service",
+    "permalink": "/relationships/ingress-to-people-service"
+  },
+  "next": {
+    "title": "Ingress To Trade Feed",
+    "permalink": "/relationships/ingress-to-trade-feed"
+  }
+}

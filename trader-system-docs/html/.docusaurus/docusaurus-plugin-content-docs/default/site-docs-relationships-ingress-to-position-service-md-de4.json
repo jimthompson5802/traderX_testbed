@@ -1,0 +1,28 @@
+{
+  "id": "relationships/ingress-to-position-service",
+  "title": "Ingress To Position Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/ingress-to-position-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/ingress-to-position-service",
+  "permalink": "/relationships/ingress-to-position-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "ingress-to-position-service",
+    "id": "ingress-to-position-service",
+    "title": "Ingress To Position Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress To Account Service",
+    "permalink": "/relationships/ingress-to-account-service"
+  },
+  "next": {
+    "title": "Ingress To Trade Service",
+    "permalink": "/relationships/ingress-to-trade-service"
+  }
+}

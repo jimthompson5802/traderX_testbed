@@ -1,0 +1,233 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "index",
+          "docs": [
+            {
+              "id": "flows/account-management-flow",
+              "path": "/flows/account-management-flow",
+              "sidebar": "docs"
+            },
+            {
+              "id": "flows/position-viewing-flow",
+              "path": "/flows/position-viewing-flow",
+              "sidebar": "docs"
+            },
+            {
+              "id": "flows/trade-execution-flow",
+              "path": "/flows/trade-execution-flow",
+              "sidebar": "docs"
+            },
+            {
+              "id": "index",
+              "path": "/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/account-service",
+              "path": "/nodes/account-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/database",
+              "path": "/nodes/database",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/ingress",
+              "path": "/nodes/ingress",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/people-service",
+              "path": "/nodes/people-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/position-service",
+              "path": "/nodes/position-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/reference-data",
+              "path": "/nodes/reference-data",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/trade-feed",
+              "path": "/nodes/trade-feed",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/trade-processor",
+              "path": "/nodes/trade-processor",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/trade-service",
+              "path": "/nodes/trade-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "nodes/web-front-end",
+              "path": "/nodes/web-front-end",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/account-service-to-database",
+              "path": "/relationships/account-service-to-database",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/account-service-to-people-service",
+              "path": "/relationships/account-service-to-people-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-account-service",
+              "path": "/relationships/ingress-to-account-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-people-service",
+              "path": "/relationships/ingress-to-people-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-position-service",
+              "path": "/relationships/ingress-to-position-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-reference-data",
+              "path": "/relationships/ingress-to-reference-data",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-trade-feed",
+              "path": "/relationships/ingress-to-trade-feed",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-trade-service",
+              "path": "/relationships/ingress-to-trade-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/ingress-to-web-front-end",
+              "path": "/relationships/ingress-to-web-front-end",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/position-service-to-database",
+              "path": "/relationships/position-service-to-database",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-processor-to-database",
+              "path": "/relationships/trade-processor-to-database",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-processor-to-trade-feed",
+              "path": "/relationships/trade-processor-to-trade-feed",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-service-to-account-service",
+              "path": "/relationships/trade-service-to-account-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-service-to-database",
+              "path": "/relationships/trade-service-to-database",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-service-to-people-service",
+              "path": "/relationships/trade-service-to-people-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-service-to-reference-data",
+              "path": "/relationships/trade-service-to-reference-data",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/trade-service-to-trade-feed",
+              "path": "/relationships/trade-service-to-trade-feed",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-account-service",
+              "path": "/relationships/web-front-end-to-account-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-people-service",
+              "path": "/relationships/web-front-end-to-people-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-position-service",
+              "path": "/relationships/web-front-end-to-position-service",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-reference-data",
+              "path": "/relationships/web-front-end-to-reference-data",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-trade-feed",
+              "path": "/relationships/web-front-end-to-trade-feed",
+              "sidebar": "docs"
+            },
+            {
+              "id": "relationships/web-front-end-to-trade-service",
+              "path": "/relationships/web-front-end-to-trade-service",
+              "sidebar": "docs"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docs": {
+              "link": {
+                "path": "/",
+                "label": "Home"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  },
+  "docusaurus-plugin-search-local": {
+    "default": {
+      "externalSearchSources": [],
+      "removeDefaultStopWordFilter": true,
+      "searchResultContextMaxLength": 50,
+      "searchResultLimits": 5,
+      "translations": {
+        "search_placeholder": "Search",
+        "see_all_results": "See all results",
+        "no_results": "No results.",
+        "search_results_for": "Search results for \"{{ keyword }}\"",
+        "search_the_documentation": "Search the documentation",
+        "count_documents_found_plural": "{{ count }} documents found",
+        "count_documents_found": "{{ count }} document found",
+        "no_documents_were_found": "No documents were found"
+      },
+      "highlightSearchTermsOnTargetPage": true,
+      "indexHash": null
+    }
+  }
+}

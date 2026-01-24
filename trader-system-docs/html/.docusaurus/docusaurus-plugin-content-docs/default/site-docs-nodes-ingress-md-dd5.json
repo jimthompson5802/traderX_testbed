@@ -1,0 +1,28 @@
+{
+  "id": "nodes/ingress",
+  "title": "Ingress Controller",
+  "description": "Details",
+  "source": "@site/docs/nodes/ingress.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/ingress",
+  "permalink": "/nodes/ingress",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "ingress",
+    "id": "ingress",
+    "title": "Ingress Controller"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Front End",
+    "permalink": "/nodes/web-front-end"
+  },
+  "next": {
+    "title": "Account Service To Database",
+    "permalink": "/relationships/account-service-to-database"
+  }
+}

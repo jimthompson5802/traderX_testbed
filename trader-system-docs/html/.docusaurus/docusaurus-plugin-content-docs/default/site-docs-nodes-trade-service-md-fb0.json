@@ -1,0 +1,28 @@
+{
+  "id": "nodes/trade-service",
+  "title": "Trade Service",
+  "description": "Details",
+  "source": "@site/docs/nodes/trade-service.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/trade-service",
+  "permalink": "/nodes/trade-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "trade-service",
+    "id": "trade-service",
+    "title": "Trade Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Position Service",
+    "permalink": "/nodes/position-service"
+  },
+  "next": {
+    "title": "Trade Processor",
+    "permalink": "/nodes/trade-processor"
+  }
+}

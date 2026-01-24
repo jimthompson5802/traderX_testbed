@@ -1,0 +1,28 @@
+{
+  "id": "relationships/web-front-end-to-trade-service",
+  "title": "Web Front End To Trade Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/web-front-end-to-trade-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/web-front-end-to-trade-service",
+  "permalink": "/relationships/web-front-end-to-trade-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "web-front-end-to-trade-service",
+    "id": "web-front-end-to-trade-service",
+    "title": "Web Front End To Trade Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Front End To Position Service",
+    "permalink": "/relationships/web-front-end-to-position-service"
+  },
+  "next": {
+    "title": "Web Front End To People Service",
+    "permalink": "/relationships/web-front-end-to-people-service"
+  }
+}

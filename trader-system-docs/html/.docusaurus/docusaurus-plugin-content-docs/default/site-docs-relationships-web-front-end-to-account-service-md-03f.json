@@ -1,0 +1,28 @@
+{
+  "id": "relationships/web-front-end-to-account-service",
+  "title": "Web Front End To Account Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/web-front-end-to-account-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/web-front-end-to-account-service",
+  "permalink": "/relationships/web-front-end-to-account-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "web-front-end-to-account-service",
+    "id": "web-front-end-to-account-service",
+    "title": "Web Front End To Account Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Processor To Trade Feed",
+    "permalink": "/relationships/trade-processor-to-trade-feed"
+  },
+  "next": {
+    "title": "Web Front End To Position Service",
+    "permalink": "/relationships/web-front-end-to-position-service"
+  }
+}

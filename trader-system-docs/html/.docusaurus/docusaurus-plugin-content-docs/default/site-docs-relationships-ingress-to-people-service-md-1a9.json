@@ -1,0 +1,28 @@
+{
+  "id": "relationships/ingress-to-people-service",
+  "title": "Ingress To People Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/ingress-to-people-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/ingress-to-people-service",
+  "permalink": "/relationships/ingress-to-people-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "ingress-to-people-service",
+    "id": "ingress-to-people-service",
+    "title": "Ingress To People Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress To Trade Service",
+    "permalink": "/relationships/ingress-to-trade-service"
+  },
+  "next": {
+    "title": "Ingress To Reference Data",
+    "permalink": "/relationships/ingress-to-reference-data"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "nodes/account-service",
+  "title": "Account Service",
+  "description": "Details",
+  "source": "@site/docs/nodes/account-service.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/account-service",
+  "permalink": "/nodes/account-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "account-service",
+    "id": "account-service",
+    "title": "Account Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Database",
+    "permalink": "/nodes/database"
+  },
+  "next": {
+    "title": "Position Service",
+    "permalink": "/nodes/position-service"
+  }
+}

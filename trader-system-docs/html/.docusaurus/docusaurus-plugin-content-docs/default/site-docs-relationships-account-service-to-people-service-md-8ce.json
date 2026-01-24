@@ -1,0 +1,28 @@
+{
+  "id": "relationships/account-service-to-people-service",
+  "title": "Account Service To People Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/account-service-to-people-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/account-service-to-people-service",
+  "permalink": "/relationships/account-service-to-people-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "account-service-to-people-service",
+    "id": "account-service-to-people-service",
+    "title": "Account Service To People Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Account Service To Database",
+    "permalink": "/relationships/account-service-to-database"
+  },
+  "next": {
+    "title": "Position Service To Database",
+    "permalink": "/relationships/position-service-to-database"
+  }
+}

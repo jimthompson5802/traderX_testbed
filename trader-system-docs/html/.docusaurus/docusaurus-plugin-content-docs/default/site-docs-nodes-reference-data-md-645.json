@@ -1,0 +1,28 @@
+{
+  "id": "nodes/reference-data",
+  "title": "Reference Data Service",
+  "description": "Details",
+  "source": "@site/docs/nodes/reference-data.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/reference-data",
+  "permalink": "/nodes/reference-data",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "reference-data",
+    "id": "reference-data",
+    "title": "Reference Data Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "People Service",
+    "permalink": "/nodes/people-service"
+  },
+  "next": {
+    "title": "Trade Feed",
+    "permalink": "/nodes/trade-feed"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "relationships/web-front-end-to-trade-feed",
+  "title": "Web Front End To Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/relationships/web-front-end-to-trade-feed.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/web-front-end-to-trade-feed",
+  "permalink": "/relationships/web-front-end-to-trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "web-front-end-to-trade-feed",
+    "id": "web-front-end-to-trade-feed",
+    "title": "Web Front End To Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Front End To Reference Data",
+    "permalink": "/relationships/web-front-end-to-reference-data"
+  },
+  "next": {
+    "title": "Ingress To Web Front End",
+    "permalink": "/relationships/ingress-to-web-front-end"
+  }
+}
