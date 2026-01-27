@@ -1,0 +1,28 @@
+{
+  "id": "nodes/ingress",
+  "title": "Ingress Gateway",
+  "description": "Details",
+  "source": "@site/docs/nodes/ingress.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/ingress",
+  "permalink": "/nodes/ingress",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "ingress",
+    "id": "ingress",
+    "title": "Ingress Gateway"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Frontend React",
+    "permalink": "/nodes/web-frontend-react"
+  },
+  "next": {
+    "title": "Trader Users",
+    "permalink": "/nodes/trader-users"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "nodes/market-data-provider",
+  "title": "Market Data Provider",
+  "description": "Details",
+  "source": "@site/docs/nodes/market-data-provider.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/market-data-provider",
+  "permalink": "/nodes/market-data-provider",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "market-data-provider",
+    "id": "market-data-provider",
+    "title": "Market Data Provider"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trader Users",
+    "permalink": "/nodes/trader-users"
+  },
+  "next": {
+    "title": "Trader Users To Angular",
+    "permalink": "/relationships/trader-users-to-angular"
+  }
+}

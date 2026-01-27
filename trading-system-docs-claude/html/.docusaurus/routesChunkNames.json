@@ -1,0 +1,220 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/search-044": {
+    "__comp": "__comp---theme-search-page-1-a-4-d6f",
+    "__context": {
+      "plugin": "plugin---search-136-801"
+    }
+  },
+  "/-4ee": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---aba-d70"
+    }
+  },
+  "/-6d5": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---22-d-307"
+  },
+  "/-eab": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/flows/account-management-flow-7e7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---flows-account-management-flow-31-f-b75"
+  },
+  "/flows/external-market-data-flow-157": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---flows-external-market-data-flowdb-9-135"
+  },
+  "/flows/position-query-flow-de3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---flows-position-query-flow-6-ff-c01"
+  },
+  "/flows/realtime-trade-updates-flow-3c7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---flows-realtime-trade-updates-flowbb-6-3f8"
+  },
+  "/flows/trade-execution-flow-4ad": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---flows-trade-execution-flowc-9-d-635"
+  },
+  "/nodes/account-service-c25": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-account-serviceab-4-339"
+  },
+  "/nodes/database-aed": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-database-871-e60"
+  },
+  "/nodes/ingress-5e4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-ingressdd-5-a4d"
+  },
+  "/nodes/market-data-provider-9a7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-market-data-provider-34-d-374"
+  },
+  "/nodes/people-service-949": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-people-service-4-d-9-bd8"
+  },
+  "/nodes/position-service-a44": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-position-service-7-ab-401"
+  },
+  "/nodes/reference-data-c30": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-reference-data-645-ea3"
+  },
+  "/nodes/trade-feed-1db": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-trade-feed-644-6c4"
+  },
+  "/nodes/trade-processor-dde": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-trade-processor-1-fe-919"
+  },
+  "/nodes/trade-service-e57": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-trade-servicefb-0-294"
+  },
+  "/nodes/trader-users-eaf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-trader-usersea-4-b11"
+  },
+  "/nodes/web-frontend-angular-4c5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-web-frontend-angular-937-6e9"
+  },
+  "/nodes/web-frontend-react-f21": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodes-web-frontend-reacte-60-cea"
+  },
+  "/relationships/account-service-to-database-c35": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-account-service-to-databaseee-4-37e"
+  },
+  "/relationships/angular-to-ingress-6fd": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-angular-to-ingressd-95-f20"
+  },
+  "/relationships/ingress-to-account-service-b69": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-account-servicea-3-a-7cf"
+  },
+  "/relationships/ingress-to-people-service-49a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-people-service-1-a-9-2d2"
+  },
+  "/relationships/ingress-to-position-service-155": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-position-servicede-4-740"
+  },
+  "/relationships/ingress-to-reference-data-ba9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-reference-data-535-79f"
+  },
+  "/relationships/ingress-to-trade-feed-ed1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-trade-feedd-3-f-5bc"
+  },
+  "/relationships/ingress-to-trade-service-3f5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-ingress-to-trade-service-221-5a7"
+  },
+  "/relationships/market-data-to-trade-feed-159": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-market-data-to-trade-feed-557-655"
+  },
+  "/relationships/position-service-to-database-64f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-position-service-to-database-500-e31"
+  },
+  "/relationships/react-to-ingress-d84": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-react-to-ingresse-32-6c2"
+  },
+  "/relationships/trade-processor-to-database-76d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-processor-to-databased-42-219"
+  },
+  "/relationships/trade-processor-to-trade-feed-1d9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-processor-to-trade-feedf-1-b-7c4"
+  },
+  "/relationships/trade-service-to-account-service-409": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-service-to-account-service-37-a-322"
+  },
+  "/relationships/trade-service-to-database-eef": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-service-to-database-013-db7"
+  },
+  "/relationships/trade-service-to-people-service-ef8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-service-to-people-serviceaea-58c"
+  },
+  "/relationships/trade-service-to-reference-data-f81": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-service-to-reference-dataa-67-f31"
+  },
+  "/relationships/trade-service-to-trade-feed-9de": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trade-service-to-trade-feed-7-bd-68a"
+  },
+  "/relationships/trader-users-to-angular-daf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trader-users-to-angular-48-e-ddf"
+  },
+  "/relationships/trader-users-to-react-e9f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---relationships-trader-users-to-react-354-f27"
+  },
+  "/-bea": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---c-37-d02"
+  }
+}

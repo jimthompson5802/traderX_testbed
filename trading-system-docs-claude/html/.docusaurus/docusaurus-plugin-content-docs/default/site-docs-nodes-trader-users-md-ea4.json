@@ -1,0 +1,28 @@
+{
+  "id": "nodes/trader-users",
+  "title": "Trader Users",
+  "description": "Details",
+  "source": "@site/docs/nodes/trader-users.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/trader-users",
+  "permalink": "/nodes/trader-users",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "trader-users",
+    "id": "trader-users",
+    "title": "Trader Users"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress Gateway",
+    "permalink": "/nodes/ingress"
+  },
+  "next": {
+    "title": "Market Data Provider",
+    "permalink": "/nodes/market-data-provider"
+  }
+}

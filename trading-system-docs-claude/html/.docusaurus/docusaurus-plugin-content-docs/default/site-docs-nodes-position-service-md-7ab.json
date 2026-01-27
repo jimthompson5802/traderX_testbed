@@ -1,0 +1,28 @@
+{
+  "id": "nodes/position-service",
+  "title": "Position Service",
+  "description": "Details",
+  "source": "@site/docs/nodes/position-service.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/position-service",
+  "permalink": "/nodes/position-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "position-service",
+    "id": "position-service",
+    "title": "Position Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Account Service",
+    "permalink": "/nodes/account-service"
+  },
+  "next": {
+    "title": "Trade Service",
+    "permalink": "/nodes/trade-service"
+  }
+}

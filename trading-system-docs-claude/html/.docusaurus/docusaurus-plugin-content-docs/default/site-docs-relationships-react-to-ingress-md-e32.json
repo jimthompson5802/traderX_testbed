@@ -1,0 +1,28 @@
+{
+  "id": "relationships/react-to-ingress",
+  "title": "React To Ingress",
+  "description": "Details",
+  "source": "@site/docs/relationships/react-to-ingress.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/react-to-ingress",
+  "permalink": "/relationships/react-to-ingress",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "react-to-ingress",
+    "id": "react-to-ingress",
+    "title": "React To Ingress"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Angular To Ingress",
+    "permalink": "/relationships/angular-to-ingress"
+  },
+  "next": {
+    "title": "Ingress To Account Service",
+    "permalink": "/relationships/ingress-to-account-service"
+  }
+}

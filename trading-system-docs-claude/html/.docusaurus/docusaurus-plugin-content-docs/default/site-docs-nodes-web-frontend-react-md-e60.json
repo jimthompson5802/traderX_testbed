@@ -1,0 +1,28 @@
+{
+  "id": "nodes/web-frontend-react",
+  "title": "Web Frontend React",
+  "description": "Details",
+  "source": "@site/docs/nodes/web-frontend-react.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/web-frontend-react",
+  "permalink": "/nodes/web-frontend-react",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "web-frontend-react",
+    "id": "web-frontend-react",
+    "title": "Web Frontend React"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Web Frontend Angular",
+    "permalink": "/nodes/web-frontend-angular"
+  },
+  "next": {
+    "title": "Ingress Gateway",
+    "permalink": "/nodes/ingress"
+  }
+}

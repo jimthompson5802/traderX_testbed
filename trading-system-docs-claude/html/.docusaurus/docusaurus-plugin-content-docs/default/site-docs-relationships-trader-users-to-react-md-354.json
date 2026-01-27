@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trader-users-to-react",
+  "title": "Trader Users To React",
+  "description": "Details",
+  "source": "@site/docs/relationships/trader-users-to-react.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trader-users-to-react",
+  "permalink": "/relationships/trader-users-to-react",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trader-users-to-react",
+    "id": "trader-users-to-react",
+    "title": "Trader Users To React"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trader Users To Angular",
+    "permalink": "/relationships/trader-users-to-angular"
+  },
+  "next": {
+    "title": "Angular To Ingress",
+    "permalink": "/relationships/angular-to-ingress"
+  }
+}

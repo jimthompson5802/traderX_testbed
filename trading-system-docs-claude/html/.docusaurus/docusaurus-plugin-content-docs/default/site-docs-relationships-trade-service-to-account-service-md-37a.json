@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trade-service-to-account-service",
+  "title": "Trade Service To Account Service",
+  "description": "Details",
+  "source": "@site/docs/relationships/trade-service-to-account-service.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trade-service-to-account-service",
+  "permalink": "/relationships/trade-service-to-account-service",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trade-service-to-account-service",
+    "id": "trade-service-to-account-service",
+    "title": "Trade Service To Account Service"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress To Trade Feed",
+    "permalink": "/relationships/ingress-to-trade-feed"
+  },
+  "next": {
+    "title": "Trade Service To People Service",
+    "permalink": "/relationships/trade-service-to-people-service"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "relationships/ingress-to-trade-feed",
+  "title": "Ingress To Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/relationships/ingress-to-trade-feed.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/ingress-to-trade-feed",
+  "permalink": "/relationships/ingress-to-trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "ingress-to-trade-feed",
+    "id": "ingress-to-trade-feed",
+    "title": "Ingress To Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Ingress To Reference Data",
+    "permalink": "/relationships/ingress-to-reference-data"
+  },
+  "next": {
+    "title": "Trade Service To Account Service",
+    "permalink": "/relationships/trade-service-to-account-service"
+  }
+}

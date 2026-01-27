@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trader-users-to-angular",
+  "title": "Trader Users To Angular",
+  "description": "Details",
+  "source": "@site/docs/relationships/trader-users-to-angular.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trader-users-to-angular",
+  "permalink": "/relationships/trader-users-to-angular",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trader-users-to-angular",
+    "id": "trader-users-to-angular",
+    "title": "Trader Users To Angular"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Market Data Provider",
+    "permalink": "/nodes/market-data-provider"
+  },
+  "next": {
+    "title": "Trader Users To React",
+    "permalink": "/relationships/trader-users-to-react"
+  }
+}

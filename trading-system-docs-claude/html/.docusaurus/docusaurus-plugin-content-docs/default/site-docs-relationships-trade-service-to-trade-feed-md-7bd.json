@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trade-service-to-trade-feed",
+  "title": "Trade Service To Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/relationships/trade-service-to-trade-feed.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trade-service-to-trade-feed",
+  "permalink": "/relationships/trade-service-to-trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trade-service-to-trade-feed",
+    "id": "trade-service-to-trade-feed",
+    "title": "Trade Service To Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Service To Reference Data",
+    "permalink": "/relationships/trade-service-to-reference-data"
+  },
+  "next": {
+    "title": "Trade Service To Database",
+    "permalink": "/relationships/trade-service-to-database"
+  }
+}

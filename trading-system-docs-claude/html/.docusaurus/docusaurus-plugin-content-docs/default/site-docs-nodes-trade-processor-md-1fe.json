@@ -1,0 +1,28 @@
+{
+  "id": "nodes/trade-processor",
+  "title": "Trade Processor",
+  "description": "Details",
+  "source": "@site/docs/nodes/trade-processor.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/trade-processor",
+  "permalink": "/nodes/trade-processor",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "trade-processor",
+    "id": "trade-processor",
+    "title": "Trade Processor"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Feed",
+    "permalink": "/nodes/trade-feed"
+  },
+  "next": {
+    "title": "Database",
+    "permalink": "/nodes/database"
+  }
+}

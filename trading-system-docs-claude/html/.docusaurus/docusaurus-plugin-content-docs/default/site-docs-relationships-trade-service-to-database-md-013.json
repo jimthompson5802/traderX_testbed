@@ -1,0 +1,28 @@
+{
+  "id": "relationships/trade-service-to-database",
+  "title": "Trade Service To Database",
+  "description": "Details",
+  "source": "@site/docs/relationships/trade-service-to-database.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/trade-service-to-database",
+  "permalink": "/relationships/trade-service-to-database",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "trade-service-to-database",
+    "id": "trade-service-to-database",
+    "title": "Trade Service To Database"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Service To Trade Feed",
+    "permalink": "/relationships/trade-service-to-trade-feed"
+  },
+  "next": {
+    "title": "Account Service To Database",
+    "permalink": "/relationships/account-service-to-database"
+  }
+}

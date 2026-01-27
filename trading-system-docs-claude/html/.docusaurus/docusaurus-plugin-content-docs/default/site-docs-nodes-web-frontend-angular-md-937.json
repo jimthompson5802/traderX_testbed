@@ -1,0 +1,28 @@
+{
+  "id": "nodes/web-frontend-angular",
+  "title": "Web Frontend Angular",
+  "description": "Details",
+  "source": "@site/docs/nodes/web-frontend-angular.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/web-frontend-angular",
+  "permalink": "/nodes/web-frontend-angular",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "node-id": "web-frontend-angular",
+    "id": "web-frontend-angular",
+    "title": "Web Frontend Angular"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Database",
+    "permalink": "/nodes/database"
+  },
+  "next": {
+    "title": "Web Frontend React",
+    "permalink": "/nodes/web-frontend-react"
+  }
+}

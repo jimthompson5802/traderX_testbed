@@ -1,0 +1,28 @@
+{
+  "id": "relationships/market-data-to-trade-feed",
+  "title": "Market Data To Trade Feed",
+  "description": "Details",
+  "source": "@site/docs/relationships/market-data-to-trade-feed.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/market-data-to-trade-feed",
+  "permalink": "/relationships/market-data-to-trade-feed",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "architecture": "../../../../trader-system.architecture.json",
+    "relationship-id": "market-data-to-trade-feed",
+    "id": "market-data-to-trade-feed",
+    "title": "Market Data To Trade Feed"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Trade Processor To Database",
+    "permalink": "/relationships/trade-processor-to-database"
+  },
+  "next": {
+    "title": "Trade Execution Flow",
+    "permalink": "/flows/trade-execution-flow"
+  }
+}
