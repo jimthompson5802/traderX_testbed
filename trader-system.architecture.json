@@ -6,7 +6,7 @@
     "metadata": {
         "architecture-version": "1.0.0",
         "created": "2026-01-27",
-        "last-updated": "2026-01-27",
+        "last-updated": "2026-01-29",
         "owner": "Trading Platform Team",
         "business-domain": "Capital Markets Trading",
         "environment": "production",
@@ -19,6 +19,81 @@
             "database": "H2",
             "message-bus": "Socket.IO",
             "api-gateway": "Nginx"
+        }
+    },
+    "controls": {
+        "vulnerability-management": {
+            "description": "Automated vulnerability scanning for all dependencies and container images to maintain security posture and compliance with SOX and FINRA requirements",
+            "requirements": [
+                {
+                    "requirement-url": "https://schemas.traderx.finos.org/controls/vulnerability-scanning.json",
+                    "config": {
+                        "scan-tools": ["OWASP Dependency-Check", "Trivy"],
+                        "scan-frequency": "every-commit",
+                        "cvss-threshold": 5.0,
+                        "scope": ["java-dependencies", "dotnet-assemblies", "npm-modules", "docker-images"],
+                        "implementation-location": ".github/workflows/security.yml",
+                        "automated": true,
+                        "failure-on-high-severity": true
+                    }
+                }
+            ]
+        },
+        "audit-logging-framework": {
+            "description": "Enterprise-wide audit logging implementation using Logback for Java services and Serilog for .NET services to support SOX and FINRA audit requirements",
+            "requirements": [
+                {
+                    "requirement-url": "https://schemas.traderx.finos.org/controls/audit-logging.json",
+                    "config": {
+                        "java-framework": "Logback with SLF4J",
+                        "dotnet-framework": "Serilog",
+                        "log-level": "INFO",
+                        "log-destinations": ["console", "rolling-file"],
+                        "retention-period": "7-years",
+                        "log-format": "structured-json",
+                        "audit-events": [
+                            "trade-execution",
+                            "account-creation",
+                            "user-validation",
+                            "database-operations",
+                            "authentication-events"
+                        ]
+                    }
+                }
+            ]
+        },
+        "https-enforcement": {
+            "description": "HTTPS enforcement across all external-facing services to ensure data confidentiality and integrity during transmission",
+            "requirements": [
+                {
+                    "requirement-url": "https://schemas.traderx.finos.org/controls/transport-security.json",
+                    "config": {
+                        "protocol": "HTTPS",
+                        "tls-version": "1.2+",
+                        "enforcement-mechanism": "UseHttpsRedirection middleware",
+                        "implementation-location": "people-service/PeopleService.WebApi/Program.cs:42",
+                        "scope": ["web-frontends", "api-gateway", "people-service"]
+                    }
+                }
+            ]
+        },
+        "secure-configuration-management": {
+            "description": "Environment-based configuration management to prevent credential exposure and support secure deployment across environments",
+            "requirements": [
+                {
+                    "requirement-url": "https://schemas.traderx.finos.org/controls/configuration-security.json",
+                    "config": {
+                        "credential-storage": "environment-variables",
+                        "no-hardcoded-secrets": true,
+                        "database-credentials": "externalized",
+                        "configuration-files": [
+                            "application.properties",
+                            "appsettings.json"
+                        ],
+                        "secret-pattern": "${VARIABLE_NAME:default}"
+                    }
+                }
+            ]
         }
     },
     "nodes": [
