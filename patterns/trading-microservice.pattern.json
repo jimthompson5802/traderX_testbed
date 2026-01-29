@@ -1,0 +1,324 @@
+{
+    "$schema": "https://calm.finos.org/release/1.1/meta/calm.json",
+    "$id": "https://patterns.traderx.finos.org/trading-microservice-v1.json",
+    "title": "Trading Microservice Pattern",
+    "description": "Reusable pattern for creating trading system microservices with REST APIs, database connectivity, health checks, and OpenAPI documentation. Supports Java/Spring Boot and .NET/ASP.NET Core implementations.",
+    "type": "object",
+    "properties": {
+        "nodes": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "prefixItems": [
+                {
+                    "anyOf": [
+                        {
+                            "$ref": "https://calm.finos.org/release/1.1/meta/core.json#/defs/node",
+                            "type": "object",
+                            "properties": {
+                                "unique-id": {
+                                    "const": "microservice"
+                                },
+                                "node-type": {
+                                    "const": "service"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "description": {
+                                    "type": "string"
+                                },
+                                "interfaces": {
+                                    "type": "array",
+                                    "minItems": 1,
+                                    "maxItems": 1,
+                                    "prefixItems": [
+                                        {
+                                            "type": "object",
+                                            "properties": {
+                                                "unique-id": {
+                                                    "const": "api-interface"
+                                                },
+                                                "port": {
+                                                    "type": "integer"
+                                                }
+                                            },
+                                            "required": ["unique-id", "port"]
+                                        }
+                                    ]
+                                },
+                                "metadata": {
+                                    "type": "object",
+                                    "properties": {
+                                        "runtime": {
+                                            "const": "Java 21"
+                                        },
+                                        "framework": {
+                                            "const": "Spring Boot 3.5.7"
+                                        },
+                                        "build-tool": {
+                                            "const": "Gradle"
+                                        },
+                                        "api-documentation": {
+                                            "const": "SpringDoc OpenAPI 2.8.14"
+                                        },
+                                        "logging-framework": {
+                                            "const": "Logback with SLF4J"
+                                        },
+                                        "version": {
+                                            "type": "string"
+                                        },
+                                        "owner": {
+                                            "type": "string"
+                                        },
+                                        "business-criticality": {
+                                            "type": "string",
+                                            "enum": ["low", "medium", "high", "critical"]
+                                        },
+                                        "data-classification": {
+                                            "type": "string",
+                                            "enum": ["public", "internal", "confidential", "restricted"]
+                                        }
+                                    },
+                                    "required": ["version", "owner", "business-criticality"]
+                                }
+                            },
+                            "required": ["unique-id", "node-type", "name", "description", "interfaces", "metadata"]
+                        },
+                        {
+                            "$ref": "https://calm.finos.org/release/1.1/meta/core.json#/defs/node",
+                            "type": "object",
+                            "properties": {
+                                "unique-id": {
+                                    "const": "microservice"
+                                },
+                                "node-type": {
+                                    "const": "service"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "description": {
+                                    "type": "string"
+                                },
+                                "interfaces": {
+                                    "type": "array",
+                                    "minItems": 1,
+                                    "maxItems": 1,
+                                    "prefixItems": [
+                                        {
+                                            "type": "object",
+                                            "properties": {
+                                                "unique-id": {
+                                                    "const": "api-interface"
+                                                },
+                                                "port": {
+                                                    "type": "integer"
+                                                }
+                                            },
+                                            "required": ["unique-id", "port"]
+                                        }
+                                    ]
+                                },
+                                "metadata": {
+                                    "type": "object",
+                                    "properties": {
+                                        "runtime": {
+                                            "const": ".NET 9.0"
+                                        },
+                                        "framework": {
+                                            "const": "ASP.NET Core"
+                                        },
+                                        "logging-framework": {
+                                            "const": "Serilog"
+                                        },
+                                        "validation-framework": {
+                                            "const": "FluentValidation"
+                                        },
+                                        "version": {
+                                            "type": "string"
+                                        },
+                                        "owner": {
+                                            "type": "string"
+                                        },
+                                        "business-criticality": {
+                                            "type": "string",
+                                            "enum": ["low", "medium", "high", "critical"]
+                                        },
+                                        "data-classification": {
+                                            "type": "string",
+                                            "enum": ["public", "internal", "confidential", "restricted"]
+                                        }
+                                    },
+                                    "required": ["version", "owner", "business-criticality"]
+                                }
+                            },
+                            "required": ["unique-id", "node-type", "name", "description", "interfaces", "metadata"]
+                        }
+                    ]
+                },
+                {
+                    "$ref": "https://calm.finos.org/release/1.1/meta/core.json#/defs/node",
+                    "type": "object",
+                    "properties": {
+                        "unique-id": {
+                            "const": "database"
+                        },
+                        "node-type": {
+                            "const": "database"
+                        },
+                        "name": {
+                            "type": "string"
+                        },
+                        "description": {
+                            "type": "string"
+                        },
+                        "interfaces": {
+                            "type": "array",
+                            "minItems": 1,
+                            "maxItems": 1,
+                            "prefixItems": [
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "unique-id": {
+                                            "const": "database-port"
+                                        },
+                                        "port": {
+                                            "type": "integer"
+                                        }
+                                    },
+                                    "required": ["unique-id", "port"]
+                                }
+                            ]
+                        },
+                        "metadata": {
+                            "type": "object",
+                            "properties": {
+                                "database-type": {
+                                    "type": "string"
+                                },
+                                "owner": {
+                                    "type": "string"
+                                },
+                                "business-criticality": {
+                                    "type": "string",
+                                    "enum": ["low", "medium", "high", "critical"]
+                                },
+                                "data-classification": {
+                                    "type": "string",
+                                    "enum": ["public", "internal", "confidential", "restricted"]
+                                }
+                            },
+                            "required": ["database-type", "owner"]
+                        }
+                    },
+                    "required": ["unique-id", "node-type", "name", "description", "interfaces", "metadata"]
+                }
+            ]
+        },
+        "relationships": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1,
+            "prefixItems": [
+                {
+                    "$ref": "https://calm.finos.org/release/1.1/meta/core.json#/defs/relationship",
+                    "type": "object",
+                    "properties": {
+                        "unique-id": {
+                            "const": "microservice-to-database"
+                        },
+                        "description": {
+                            "type": "string"
+                        },
+                        "protocol": {
+                            "const": "JDBC"
+                        },
+                        "relationship-type": {
+                            "const": {
+                                "connects": {
+                                    "source": {
+                                        "node": "microservice"
+                                    },
+                                    "destination": {
+                                        "node": "database"
+                                    }
+                                }
+                            }
+                        },
+                        "metadata": {
+                            "type": "object",
+                            "properties": {
+                                "connection-pool-size": {
+                                    "type": "integer"
+                                },
+                                "connection-timeout": {
+                                    "type": "string"
+                                },
+                                "idle-timeout": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "required": ["unique-id", "description", "protocol", "relationship-type"]
+                }
+            ]
+        },
+        "metadata": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1,
+            "prefixItems": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "pattern-version": {
+                            "const": "1.0.0"
+                        },
+                        "deployment": {
+                            "type": "object",
+                            "properties": {
+                                "container-orchestration": {
+                                    "type": "string",
+                                    "enum": ["Kubernetes", "Docker Compose", "Azure Radius"]
+                                },
+                                "health-checks": {
+                                    "type": "object",
+                                    "properties": {
+                                        "liveness-endpoint": {
+                                            "const": "/health/alive"
+                                        },
+                                        "readiness-endpoint": {
+                                            "const": "/health/ready"
+                                        }
+                                    },
+                                    "required": ["liveness-endpoint", "readiness-endpoint"]
+                                }
+                            },
+                            "required": ["container-orchestration", "health-checks"]
+                        },
+                        "configuration": {
+                            "type": "object",
+                            "properties": {
+                                "externalized-config": {
+                                    "const": true
+                                },
+                                "environment-variables": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                }
+                            },
+                            "required": ["externalized-config"]
+                        }
+                    },
+                    "required": ["pattern-version", "deployment", "configuration"]
+                }
+            ]
+        }
+    },
+    "required": ["nodes", "relationships", "metadata"]
+}

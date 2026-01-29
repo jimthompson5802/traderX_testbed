@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "unique-id": "database",
+      "node-type": "database",
+      "name": "[[ NAME ]]",
+      "description": "[[ DESCRIPTION ]]",
+      "interfaces": [
+        {
+          "unique-id": "database-port",
+          "port": -1
+        }
+      ],
+      "metadata": {
+        "database-type": "[[ DATABASE_TYPE ]]",
+        "owner": "[[ OWNER ]]",
+        "business-criticality": "[[ BUSINESS_CRITICALITY ]]",
+        "data-classification": "[[ DATA_CLASSIFICATION ]]"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "unique-id": "microservice-to-database",
+      "description": "[[ DESCRIPTION ]]",
+      "protocol": "JDBC",
+      "relationship-type": {
+        "connects": {
+          "source": {
+            "node": "microservice"
+          },
+          "destination": {
+            "node": "database"
+          }
+        }
+      },
+      "metadata": {
+        "connection-pool-size": -1,
+        "connection-timeout": "[[ CONNECTION_TIMEOUT ]]",
+        "idle-timeout": "[[ IDLE_TIMEOUT ]]"
+      }
+    }
+  ],
+  "metadata": [
+    {
+      "pattern-version": "1.0.0",
+      "deployment": {
+        "container-orchestration": "[[ CONTAINER_ORCHESTRATION ]]",
+        "health-checks": {
+          "liveness-endpoint": "/health/alive",
+          "readiness-endpoint": "/health/ready"
+        }
+      },
+      "configuration": {
+        "externalized-config": true,
+        "environment-variables": [
+          "[[ ENVIRONMENT_VARIABLES ]]"
+        ]
+      }
+    }
+  ],
+  "$schema": "https://patterns.traderx.finos.org/trading-microservice-v1.json"
+}
